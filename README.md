@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Haasith Vishal 👋
 
-<!--
-**HaasithVishal29/haasithvishal29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Software Testing Enthusiast
+- Skilled in Manual Testing, API Testing, JMeter, Postman
+- Learning Automation Testing and AWS
+- B.Tech Graduate
 
-Here are some ideas to get you started:
+## Skills
+- Manual Testing
+- API Testing
+- Postman
+- JMeter
+- SQL
+- AWS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### EduBridge Learning Platform Testing
+- Functional Testing
+- API Testing using Postman
+- Performance Testing using JMeter
+- Bug Reporting using Jira
+
+### Android Application Testing
+- UI Testing
+- Regression Testing
+- Test Case Design
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/haasith-vishal-k-l
+- Email: haasithvishal29@gmail.com

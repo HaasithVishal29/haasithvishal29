@@ -31,4 +31,4 @@
 ## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/haasith-vishal-k-l
-- Email: haasithvishal29@gmail.com
+- Email: haasithvishal@gmail.com
